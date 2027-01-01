@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenzie Catering — Catering &amp; Wedding Package Cipondoh, Tangerang (Concept Demo)</title>
+<meta name="description" content="Konsep website untuk Kenzie Catering, layanan catering dan wedding package di Cipondoh, Tangerang. Cek menu per porsi, paket engagement, akad intim, dan resepsi, lalu kirim inquiry via WhatsApp. Halaman demo, bukan situs resmi.">
+<meta name="theme-color" content="#FAF5EC">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Kenzie Catering — Catering &amp; Wedding Package Cipondoh, Tangerang (Concept Demo)">
+<meta property="og:description" content="Menu catering mulai Rp 55.000/porsi, paket akad intim, engagement, dan resepsi 600–1.000 tamu. Konsep demo, bukan situs resmi Kenzie Catering.">
+<meta property="og:image" content="assets/foto/hero-hands.webp">
+<link rel="icon" type="image/webp" href="assets/logo.webp">
+<link rel="preload" href="assets/fonts/playfair-display-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-display-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/foto/hero-hands.webp" as="image" type="image/webp">
+<style>
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 700;font-display:swap;src:url("assets/fonts/playfair-display-normal.woff2") format("woff2");}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 600;font-display:swap;src:url("assets/fonts/playfair-display-italic.woff2") format("woff2");}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:300 700;font-display:swap;src:url("assets/fonts/montserrat-normal.woff2") format("woff2");}
+
+:root{
+  --ivory:#FAF5EC;
+  --paper:#FFFCF6;
+  --sand:#EFE4D3;
+  --gold:#C7A35B;
+  --gold-deep:#75531D;
+  --gold-light:#E8CF9A;
+  --ink:#241B12;
+  --body:#4A3E32;
+  --muted:#625446;
+  --espresso:#1F1710;
+  --espresso-2:#2A1F15;
+  --on-dark:#F7EFE2;
+  --on-dark-soft:#E4D7C4;
+  --line:rgba(36,27,18,.14);
+  --line-strong:rgba(36,27,18,.28);
+  --line-dark:rgba(247,239,226,.18);
+  --shadow:0 30px 60px -34px rgba(31,23,16,.55);
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --font-body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1200px;
+  --gutter:clamp(20px,4.4vw,52px);
+  --sect:clamp(62px,7.6vw,108px);
+  --focus:#75531D;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font-body);font-weight:400;font-size:1rem;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;}
+img{display:block;max-width:100%;height:auto;}
+h1,h2,h3,p,figure,ul,ol,dl,dd{margin:0;}
+ul,ol{padding:0;list-style:none;}
+a{color:inherit;}
+button{font:inherit;color:inherit;cursor:pointer;}
+[hidden]{display:none !important;}
+::selection{background:var(--gold-light);color:var(--espresso);}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter);}
+.skip{position:fixed;left:12px;top:-160px;z-index:300;background:var(--espresso);color:var(--on-dark);padding:12px 18px;border:1px solid var(--gold);text-decoration:none;font-weight:600;font-size:.86rem;}
+.skip:focus{top:12px;}
+main{display:block;}
+main:focus{outline:none;}
+section[id]{scroll-margin-top:86px;}
+
+/* Demo banner */
+.demo-bar{position:relative;z-index:70;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;padding:10px 16px;background:#EAD9BA;color:#2A2015;border-bottom:1px solid rgba(42,32,21,.18);font-size:.78rem;line-height:1.5;text-align:center;}
+.demo-bar .tag{display:inline-block;padding:2px 9px;border:1px solid rgba(42,32,21,.6);border-radius:999px;font-size:.66rem;font-weight:700;letter-spacing:.18em;}
+.demo-bar strong{font-weight:600;}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(250,245,236,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px;}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-height:44px;}
+.brand img{height:58px;width:auto;}
+.brand span{font-family:var(--display);font-size:1.05rem;font-weight:600;line-height:1.15;letter-spacing:.02em;}
+.brand small{display:block;font-family:var(--font-body);font-size:.6rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-deep);}
+.nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px);}
+.nav a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-size:.79rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--ink);position:relative;}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:var(--gold-deep);transform:scaleX(0);transform-origin:left;transition:transform .2s ease;}
+.nav a:not(.btn):hover::after,.nav a:not(.btn):focus-visible::after{transform:scaleX(1);}
+.nav-toggle{display:none;align-items:center;gap:8px;min-height:44px;padding:10px 14px;background:transparent;border:1px solid var(--line-strong);border-radius:2px;font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+.nav-toggle svg{width:18px;height:18px;}
+.mobile-nav{position:absolute;left:0;right:0;top:100%;background:var(--ivory);border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px var(--gutter) 22px;}
+.mobile-nav a:not(.btn){display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--line);font-size:.86rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;}
+.mobile-nav .btn{margin-top:16px;width:100%;justify-content:center;}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:12px 20px;border:1px solid transparent;border-radius:2px;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;line-height:1.3;text-decoration:none;text-align:center;transition:background-color .18s ease,color .18s ease,border-color .18s ease;}
+.btn svg{width:17px;height:17px;flex:none;}
+.btn--dark{background:var(--espresso);color:var(--on-dark);border-color:var(--espresso);}
+.btn--dark:hover{background:#3A2A1B;border-color:#3A2A1B;}
+.btn--gold{background:var(--gold);color:#21170C;border-color:var(--gold);}
+.btn--gold:hover{background:#D4B270;border-color:#D4B270;}
+.btn--outline{background:transparent;color:var(--ink);border-color:var(--line-strong);}
+.btn--outline:hover{border-color:var(--ink);background:#fff;}
+.contact .btn--gold:hover{color:#21170C;}
+.contact .btn--outline{color:var(--on-dark);border-color:rgba(247,239,226,.5);}
+.contact .btn--outline:hover{border-color:var(--on-dark);background:rgba(255,255,255,.06);}
+.contact .btn{--focus:#F1D9A9;}
+
+/* Hero */
+.hero{position:relative;padding:clamp(34px,5vw,68px) 0 clamp(48px,6vw,86px);overflow:hidden;}
+.hero::before{content:"";position:absolute;inset:auto -12% -38% auto;width:min(56vw,720px);aspect-ratio:1;border:1px solid rgba(199,163,91,.28);border-radius:50%;pointer-events:none;}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(28px,5vw,72px);align-items:center;}
+.eyebrow{display:inline-flex;align-items:center;gap:11px;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);line-height:1.6;}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;flex:none;}
+.hero h1{font-family:var(--display);font-weight:600;font-size:clamp(2.45rem,5.1vw,4.55rem);line-height:1.04;letter-spacing:-.015em;margin-top:18px;text-wrap:balance;}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gold-deep);}
+.hero__lead{margin-top:22px;max-width:55ch;font-size:clamp(1rem,1.15vw,1.08rem);line-height:1.82;color:var(--muted);}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
+.hero__meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:.8rem;line-height:1.6;color:var(--muted);}
+.hero__meta li{position:relative;padding-left:16px;}
+.hero__meta li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--gold);}
+.hero__meta strong{color:var(--ink);font-weight:600;}
+.hero__media{position:relative;}
+.hero__frame{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:4/5;box-shadow:var(--shadow);background:var(--sand);}
+.hero__frame img{width:100%;height:100%;object-fit:cover;object-position:center 58%;}
+.hero__frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,252,246,.55);pointer-events:none;}
+.hero__badge{position:absolute;left:clamp(16px,2vw,26px);bottom:clamp(16px,2vw,26px);max-width:calc(100% - 32px);background:rgba(31,23,16,.86);color:var(--on-dark);padding:10px 14px;font-size:.7rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;line-height:1.5;border-left:2px solid var(--gold);}
+.hero__side{position:absolute;right:-2px;top:26px;writing-mode:vertical-rl;background:var(--ivory);color:var(--gold-deep);padding:12px 5px;font-size:.64rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--line);}
+
+/* Fact strip */
+.facts{background:var(--espresso);color:var(--on-dark);}
+.facts__grid{display:grid;grid-template-columns:repeat(3,1fr);}
+.facts__item{padding:clamp(22px,2.8vw,34px) clamp(18px,2.6vw,36px);border-left:1px solid var(--line-dark);}
+.facts__item:first-child{border-left:0;padding-left:0;}
+.facts__num{font-family:var(--display);font-size:clamp(1.75rem,2.9vw,2.45rem);font-weight:600;line-height:1.1;color:var(--gold-light);}
+.facts__label{margin-top:8px;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;line-height:1.5;color:var(--on-dark);}
+.facts__sub{margin-top:4px;font-size:.78rem;line-height:1.6;color:#C9B9A3;}
+
+/* Sections */
+.section{padding:var(--sect) 0;}
+.section--paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:780px;margin-bottom:clamp(26px,3.6vw,44px);}
+.section-head h2{font-family:var(--display);font-weight:600;font-size:clamp(2rem,3.9vw,3.25rem);line-height:1.08;letter-spacing:-.01em;margin-top:13px;text-wrap:balance;}
+.section-head p{margin-top:15px;max-width:66ch;color:var(--muted);font-size:.98rem;line-height:1.8;}
+.section-head a:not(.btn){color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px;}
+
+/* Tabs */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;border-bottom:1px solid var(--line-strong);margin-bottom:clamp(22px,3vw,34px);}
+.tab{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:66px;padding:13px 14px 15px;background:transparent;border:1px solid transparent;border-bottom:0;border-radius:3px 3px 0 0;text-align:left;font-family:var(--display);font-size:1.06rem;font-weight:600;line-height:1.25;color:var(--ink);position:relative;}
+.tab small{font-family:var(--font-body);font-size:.66rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.5;}
+.tab:hover{background:rgba(255,252,246,.7);}
+.tab[aria-selected="true"]{background:var(--paper);border-color:var(--line-strong);box-shadow:inset 0 3px 0 var(--gold);}
+.tab[aria-selected="true"] small{color:var(--gold-deep);}
+.tab:focus-visible{outline-offset:-3px;}
+.panel__note{font-size:.9rem;line-height:1.75;color:var(--muted);margin-bottom:20px;max-width:76ch;}
+.panel__note a{color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px;}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch;}
+.card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:clamp(20px,2.3vw,28px);}
+.card__kicker{font-size:.66rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);line-height:1.5;}
+.card h3{font-family:var(--display);font-size:1.55rem;font-weight:600;line-height:1.15;margin-top:6px;}
+.card__price{font-family:var(--display);font-size:clamp(1.5rem,2.1vw,1.85rem);font-weight:600;line-height:1.2;margin-top:5px;}
+.card__price small{font-family:var(--font-body);font-size:.76rem;font-weight:500;letter-spacing:.02em;color:var(--muted);}
+.card > ul{margin:15px 0 20px;display:grid;gap:7px;font-size:.86rem;line-height:1.58;color:var(--body);}
+.card > ul li{position:relative;padding-left:16px;}
+.card > ul li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--gold);}
+.card > ul strong{color:var(--ink);font-weight:600;}
+.card__foot{margin-top:auto;display:grid;gap:8px;}
+.card__foot .btn{width:100%;}
+.card__fine{font-size:.74rem;line-height:1.55;color:var(--muted);}
+.tiers{display:grid;gap:2px;margin:12px 0 14px;}
+.tier{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.84rem;color:var(--body);}
+.tier span{font-weight:500;letter-spacing:.02em;}
+.tier strong{font-family:var(--display);font-size:1.16rem;font-weight:600;color:var(--ink);white-space:nowrap;}
+.panel-foot{margin-top:18px;font-size:.78rem;line-height:1.7;color:var(--muted);}
+.panel-foot a{color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px;}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;}
+.shot{display:flex;flex-direction:column;gap:8px;min-width:0;}
+.shot__img{overflow:hidden;border-radius:3px;background:var(--sand);}
+.shot__img img{width:100%;height:100%;object-fit:cover;}
+.shot figcaption{font-size:.74rem;line-height:1.5;letter-spacing:.02em;color:var(--muted);}
+.shot--a{grid-column:span 6;}
+.shot--a .shot__img{aspect-ratio:16/11;}
+.shot--b,.shot--c{grid-column:span 3;}
+.shot--b .shot__img,.shot--c .shot__img{aspect-ratio:3/4;}
+.shot--d,.shot--e,.shot--f{grid-column:span 4;}
+.shot--d .shot__img{aspect-ratio:4/3;}
+.shot--e .shot__img{aspect-ratio:1/1;}
+.shot--f .shot__img{aspect-ratio:4/3;}
+.gallery__foot{margin-top:18px;font-size:.78rem;line-height:1.7;color:var(--muted);}
+.gallery__foot a{color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px;}
+
+/* Cara pesan */
+.steps-wrap{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(24px,4vw,56px);align-items:start;}
+.steps{display:grid;gap:22px;counter-reset:step;}
+.steps li{position:relative;padding-left:62px;counter-increment:step;}
+.steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:1px;font-family:var(--display);font-size:1.9rem;font-weight:600;line-height:1;color:var(--gold-deep);}
+.steps h3{font-family:var(--display);font-size:1.32rem;font-weight:600;line-height:1.25;}
+.steps p{margin-top:6px;font-size:.93rem;line-height:1.75;color:var(--muted);}
+.steps .btn{margin-top:12px;}
+.steps .btn-row{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;}
+.notes-card{background:var(--espresso);color:var(--on-dark);padding:clamp(24px,3vw,38px);border-radius:4px;}
+.notes-card h3{font-family:var(--display);font-size:1.5rem;font-weight:600;line-height:1.2;color:#FBF4E7;}
+.notes-card p{margin-top:10px;font-size:.82rem;line-height:1.7;color:#C9B9A3;}
+.notes-card ul{margin-top:16px;display:grid;gap:10px;font-size:.85rem;line-height:1.65;color:var(--on-dark-soft);}
+.notes-card li{position:relative;padding-left:18px;}
+.notes-card li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:var(--gold-light);}
+.notes-card strong{color:#FBF4E7;font-weight:600;}
+.notes-card a{color:#F1D9A9;text-decoration:underline;text-underline-offset:3px;}
+.notes-card :focus-visible{outline-color:#F1D9A9;}
+
+/* Contact */
+.contact{background:var(--espresso);color:var(--on-dark);padding:var(--sect) 0 0;}
+.contact .eyebrow{color:var(--gold-light);}
+.contact__head{max-width:760px;margin-bottom:clamp(26px,3.6vw,42px);}
+.contact__head h2{font-family:var(--display);font-weight:600;font-size:clamp(2rem,3.9vw,3.2rem);line-height:1.08;margin-top:13px;color:#FBF4E7;}
+.contact__head p{margin-top:14px;color:#D9CCBB;font-size:.96rem;line-height:1.8;max-width:64ch;}
+.contact__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;}
+.contact-card{grid-column:span 4;display:flex;flex-direction:column;align-items:flex-start;gap:9px;background:rgba(255,255,255,.025);border:1px solid var(--line-dark);border-radius:4px;padding:clamp(20px,2.4vw,28px);min-width:0;}
+.contact-card--wide{grid-column:span 6;}
+.contact-card h3{font-family:var(--font-body);font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);line-height:1.5;}
+.contact-card .big{display:inline-flex;align-items:center;min-height:48px;max-width:100%;padding-block:8px;font-family:var(--display);font-size:clamp(1.25rem,1.9vw,1.55rem);font-weight:600;line-height:1.28;color:#FBF4E7;text-decoration:none;overflow-wrap:anywhere;}
+.contact-card .big:hover{text-decoration:underline;text-underline-offset:4px;}
+.contact-card p{font-size:.86rem;line-height:1.7;color:#D9CCBB;}
+.contact-card a.inline{display:inline-flex;align-items:center;min-height:44px;font-size:.85rem;line-height:1.5;color:#F1D9A9;text-decoration:underline;text-underline-offset:3px;}
+.contact-card .link-list{display:grid;gap:2px;width:100%;}
+.contact-card .btn{margin-top:6px;}
+.contact__foot{margin-top:clamp(34px,4vw,54px);border-top:1px solid var(--line-dark);padding:22px 0 26px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:.74rem;line-height:1.7;color:#B9A997;}
+.contact__foot a{color:#E4D7C4;text-decoration:underline;text-underline-offset:3px;}
+
+/* Footer */
+.site-footer{background:#17110B;color:#CFC2B1;padding:26px 0 32px;font-size:.76rem;line-height:1.7;}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;align-items:flex-start;}
+.foot-grid p{max-width:74ch;}
+.foot-grid strong{color:#FBF4E7;font-weight:600;}
+
+/* Responsive */
+@media (max-width:980px){
+  .nav{display:none;}
+  .nav-toggle{display:inline-flex;}
+  .hero-grid{grid-template-columns:1fr;gap:34px;}
+  .hero__media{max-width:520px;width:100%;margin-inline:auto;}
+  .hero__frame{aspect-ratio:4/5;}
+  .hero__side{display:none;}
+  .steps-wrap{grid-template-columns:1fr;}
+  .contact-card,.contact-card--wide{grid-column:span 6;}
+  .contact-card:last-child{grid-column:span 12;}
+}
+@media (max-width:860px){
+  .cards{grid-template-columns:1fr;}
+  .card{max-width:none;}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .facts__grid{grid-template-columns:1fr;}
+  .facts__item{border-left:0;border-top:1px solid var(--line-dark);padding-inline:0;}
+  .facts__item:first-child{border-top:0;}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .shot--a,.shot--d{grid-column:span 2;}
+  .shot--a .shot__img{aspect-ratio:16/10;}
+  .shot--b,.shot--c,.shot--e,.shot--f{grid-column:span 1;}
+  .shot--b .shot__img,.shot--c .shot__img{aspect-ratio:3/4;}
+  .shot--d .shot__img{aspect-ratio:16/10;}
+  .shot--e .shot__img{aspect-ratio:1/1;}
+  .shot--f .shot__img{aspect-ratio:3/4;}
+  .hero::before{display:none;}
+}
+@media (max-width:560px){
+  .header-inner{min-height:68px;gap:10px;}
+  .brand img{height:48px;}
+  .brand span{display:none;}
+  .hero{padding-top:26px;}
+  .hero h1{font-size:clamp(2.1rem,10.4vw,2.7rem);}
+  .hero__cta .btn{width:100%;}
+  .tab{padding:11px 10px 13px;font-size:.98rem;}
+  .tab small{font-size:.62rem;letter-spacing:.05em;}
+  .contact-card,.contact-card--wide,.contact-card:last-child{grid-column:span 12;}
+  .contact__foot{flex-direction:column;}
+  .card{padding:20px 18px;}
+  .demo-bar{font-size:.72rem;padding:9px 12px;}
+  .steps li{padding-left:52px;}
+  .steps li::before{font-size:1.65rem;}
+}
+@media (max-width:340px){
+  .hero__meta{display:grid;gap:6px;}
+  .btn{padding-inline:14px;font-size:.74rem;letter-spacing:.07em;}
+  .tab{font-size:.92rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{transition:none !important;animation:none !important;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten utama</a>
+
+<div class="demo-bar" role="note" aria-label="Pemberitahuan demo">
+  <span class="tag">DEMO</span>
+  <span><strong>Concept demo, not the official website of Kenzie Catering.</strong> Demo konsep, bukan situs resmi Kenzie Catering.</span>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#atas" aria-label="Kenzie Catering — kembali ke atas">
+      <img src="assets/logo.webp" alt="Logo Kenzie Catering Service &amp; Wedding Package" width="520" height="359">
+      <span>Kenzie Catering<small>Cipondoh, Tangerang</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#paket">Paket</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#cara">Cara Pesan</a>
+      <a href="#kontak">Kontak</a>
+      <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20lihat%20katalog%20di%20halaman%20demo%20dan%20ingin%20bertanya%20tentang%20paket%20catering%20%26%20wedding." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.6-4A8 8 0 1 1 20 11.5Z"/><path d="M8.7 9.3c.3 2.7 2.4 4.8 5.1 5.2"/></svg>
+        Tanya via WA
+      </a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navigasi seluler" hidden>
+    <a href="#paket">Paket &amp; Harga</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#cara">Cara Pesan</a>
+    <a href="#kontak">Kontak</a>
+    <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20lihat%20katalog%20di%20halaman%20demo%20dan%20ingin%20bertanya%20tentang%20paket%20catering%20%26%20wedding." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+  </nav>
+</header>
+
+<main id="konten" tabindex="-1">
+
+  <section class="hero" id="atas" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Cipondoh, Tangerang · Catering &amp; Wedding Package</p>
+        <h1 id="hero-title">Paket catering &amp; wedding, <em>isinya jelas</em> dari katalog.</h1>
+        <p class="hero__lead">Dari menu catering per porsi sampai paket engagement, akad intim, dan resepsi 600–1.000 tamu. Harga dan isi paket bisa dicek di halaman ini sebelum menghubungi tim Kenzie.</p>
+        <div class="hero__cta">
+          <a class="btn btn--dark" href="#paket">Lihat paket &amp; harga</a>
+          <a class="btn btn--outline" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20lihat%20katalog%20di%20halaman%20demo%20dan%20ingin%20bertanya%20tentang%20paket%20catering%20%26%20wedding." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.6-4A8 8 0 1 1 20 11.5Z"/><path d="M8.7 9.3c.3 2.7 2.4 4.8 5.1 5.2"/></svg>
+            Tanya via WhatsApp
+          </a>
+        </div>
+        <ul class="hero__meta">
+          <li>Menu mulai <strong>Rp 55.000/porsi</strong></li>
+          <li>Paket akad mulai <strong>Rp 10,5 juta</strong></li>
+          <li>WhatsApp <strong>0856-9182-0430</strong></li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="hero__frame">
+          <img src="assets/foto/hero-hands.webp" alt="Tangan calon pengantin saling menggenggam dengan cincin tunangan, dokumentasi katalog Kenzie Catering." width="900" height="1273" fetchpriority="high">
+          <figcaption class="hero__badge">Dokumentasi katalog Kenzie Catering</figcaption>
+        </figure>
+        <span class="hero__side" aria-hidden="true">Kenzie Catering · Tangerang</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Ringkasan paket Kenzie Catering">
+    <div class="wrap facts__grid">
+      <div class="facts__item">
+        <p class="facts__num">Rp 55.000</p>
+        <p class="facts__label">Menu catering per porsi</p>
+        <p class="facts__sub">Menu A · Menu B Rp 58.000 · Menu C Rp 62.000</p>
+      </div>
+      <div class="facts__item">
+        <p class="facts__num">Rp 10,5 juta</p>
+        <p class="facts__label">Paket Akad Intimate Bronze</p>
+        <p class="facts__sub">Silver Rp 18 juta · Platinum Rp 23 juta</p>
+      </div>
+      <div class="facts__item">
+        <p class="facts__num">600–1.000</p>
+        <p class="facts__label">Tamu paket wedding</p>
+        <p class="facts__sub">Paket A, B, C · Standard sampai Exclusive</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="paket" aria-labelledby="paket-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">01 — Paket &amp; harga</p>
+        <h2 id="paket-title">Pilih kategori, lihat isinya, lalu kirim inquiry.</h2>
+        <p>Harga di bawah disalin dari <a href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">katalog resmi Kenzie Catering</a>. Harga paket dan daftar harga dapat berubah sewaktu-waktu; DP yang sudah dibayarkan menjadi pengikat harga.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Kategori paket Kenzie Catering">
+        <button class="tab" id="tab-katering" type="button" role="tab" aria-selected="true" aria-controls="panel-katering" tabindex="0">Katering <small>Mulai Rp 55.000/porsi</small></button>
+        <button class="tab" id="tab-wedding" type="button" role="tab" aria-selected="false" aria-controls="panel-wedding" tabindex="-1">Wedding <small>600–1.000 tamu</small></button>
+        <button class="tab" id="tab-akad" type="button" role="tab" aria-selected="false" aria-controls="panel-akad" tabindex="-1">Akad Intimate <small>Mulai Rp 10,5 juta</small></button>
+        <button class="tab" id="tab-engagement" type="button" role="tab" aria-selected="false" aria-controls="panel-engagement" tabindex="-1">Engagement <small>Mulai Rp 1,5 juta</small></button>
+      </div>
+
+      <div class="panel" id="panel-katering" role="tabpanel" aria-labelledby="tab-katering" tabindex="0">
+        <p class="panel__note">Tiga pilihan menu catering per porsi. Lauk utama bisa dipilih sesuai daftar; harga menyesuaikan ketentuan gedung dan lokasi acara.</p>
+        <div class="cards">
+          <article class="card" aria-labelledby="menu-a">
+            <p class="card__kicker">Menu A</p>
+            <h3 id="menu-a">Catering per porsi</h3>
+            <p class="card__price">Rp 55.000 <small>/porsi</small></p>
+            <ul>
+              <li>Nasi putih &amp; nasi goreng</li>
+              <li>Pilihan sop: Sop Kimlo / Sop Ayam Jagung</li>
+              <li>Ikan kakap fillet asam manis</li>
+              <li>Pilihan daging: Lada Hitam / Semur / Jagung Cabe Ijo</li>
+              <li>Pilihan ayam: Rica-Rica / Sambal Ijo</li>
+              <li>Kerupuk, aneka pudding, aneka snack, aneka buah, air mineral</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Menu%20A%20(Rp%2055.000%2Fporsi).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Menu A</a>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="menu-b">
+            <p class="card__kicker">Menu B</p>
+            <h3 id="menu-b">Catering per porsi</h3>
+            <p class="card__price">Rp 58.000 <small>/porsi</small></p>
+            <ul>
+              <li>Nasi putih &amp; nasi goreng</li>
+              <li>Pilihan sop: Sop Kimlo / Sop Ayam Jagung</li>
+              <li>Ikan kakap fillet asam manis</li>
+              <li>Pilihan daging: Lada Hitam / Rendang / Jagung Cabe Ijo</li>
+              <li>Pilihan ayam: Rica-Rica / Teriyaki</li>
+              <li>Kerupuk, aneka pudding, aneka snack, aneka buah, air mineral, aneka softdrink</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Menu%20B%20(Rp%2058.000%2Fporsi).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Menu B</a>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="menu-c">
+            <p class="card__kicker">Menu C</p>
+            <h3 id="menu-c">Catering per porsi</h3>
+            <p class="card__price">Rp 62.000 <small>/porsi</small></p>
+            <ul>
+              <li>Nasi putih &amp; nasi goreng</li>
+              <li>Pilihan sop: Sop Kimlo / Sop Ayam Jagung / Sop Bakso Sapi</li>
+              <li>Ikan kakap fillet asam manis</li>
+              <li>Pilihan daging: Rollade / Rendang / Jagung Cabe Ijo</li>
+              <li>Pilihan ayam: Rica-Rica / Teriyaki</li>
+              <li>Pilihan pendamping: Asinan Sayur / Salad Sayur / Acar Kuning</li>
+              <li>Kerupuk, aneka pudding, aneka snack, aneka buah, air mineral, aneka softdrink</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Menu%20C%20(Rp%2062.000%2Fporsi).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Menu C</a>
+            </div>
+          </article>
+        </div>
+        <p class="panel-foot">Catatan katalog: harga disesuaikan dengan ketentuan gedung &amp; lokasi acara. Harga belum termasuk PB1 dan/atau PPN 10% dari nilai pesanan catering yang dipungut gedung, jika ada.</p>
+      </div>
+
+      <div class="panel" id="panel-wedding" role="tabpanel" aria-labelledby="tab-wedding" tabindex="0" hidden>
+        <p class="panel__note">Tiga ukuran paket resepsi dengan pilihan Standard, Deluxe, dan Exclusive. Semua paket mencakup gedung subsidi, dekorasi &amp; pelaminan, rias &amp; busana, MC resepsi, dokumentasi akad &amp; resepsi, dekorasi buffet, dan perlengkapan.</p>
+        <div class="cards">
+          <article class="card" aria-labelledby="wed-a">
+            <p class="card__kicker">Paket A</p>
+            <h3 id="wed-a">600 pax · 300 undangan</h3>
+            <div class="tiers">
+              <div class="tier"><span>Standard</span><strong>Rp 75 juta</strong></div>
+              <div class="tier"><span>Deluxe</span><strong>Rp 80 juta</strong></div>
+              <div class="tier"><span>Exclusive</span><strong>Rp 85 juta</strong></div>
+            </div>
+            <ul>
+              <li>Menu A/B/C <strong>500 porsi</strong> + menu gubukan</li>
+              <li>Dekorasi pelaminan, standing flower, karpet jalan</li>
+              <li>Rias &amp; busana pengantin, orang tua, penerima tamu, among tamu</li>
+              <li>MC resepsi, dokumentasi akad &amp; resepsi (album + DVD)</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Wedding%20A%20(600%20pax%20-%20300%20undangan).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Paket A</a>
+              <p class="card__fine">Rincian bonus &amp; menu gubukan ada di katalog halaman 10.</p>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="wed-b">
+            <p class="card__kicker">Paket B</p>
+            <h3 id="wed-b">800 pax · 400 undangan</h3>
+            <div class="tiers">
+              <div class="tier"><span>Standard</span><strong>Rp 83 juta</strong></div>
+              <div class="tier"><span>Deluxe</span><strong>Rp 88 juta</strong></div>
+              <div class="tier"><span>Exclusive</span><strong>Rp 92 juta</strong></div>
+            </div>
+            <ul>
+              <li>Menu A/B/C <strong>600 porsi</strong> + menu gubukan</li>
+              <li>Dekorasi pelaminan, standing flower, karpet jalan</li>
+              <li>Rias &amp; busana pengantin, orang tua, penerima tamu, among tamu</li>
+              <li>MC resepsi, dokumentasi akad &amp; resepsi (album + DVD)</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Wedding%20B%20(800%20pax%20-%20400%20undangan).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Paket B</a>
+              <p class="card__fine">Rincian bonus &amp; menu gubukan ada di katalog halaman 11.</p>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="wed-c">
+            <p class="card__kicker">Paket C</p>
+            <h3 id="wed-c">1.000 pax · 500 undangan</h3>
+            <div class="tiers">
+              <div class="tier"><span>Standard</span><strong>Rp 98 juta</strong></div>
+              <div class="tier"><span>Deluxe</span><strong>Rp 103 juta</strong></div>
+              <div class="tier"><span>Exclusive</span><strong>Rp 108 juta</strong></div>
+            </div>
+            <ul>
+              <li>Menu A/B/C <strong>800 porsi</strong> + menu gubukan</li>
+              <li>Dekorasi pelaminan, standing flower, karpet jalan</li>
+              <li>Rias &amp; busana pengantin, orang tua, penerima tamu, among tamu</li>
+              <li>MC resepsi, dokumentasi akad &amp; resepsi (album + DVD)</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Wedding%20C%20(1.000%20pax%20-%20500%20undangan).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Paket C</a>
+              <p class="card__fine">Rincian bonus &amp; menu gubukan ada di katalog halaman 12.</p>
+            </div>
+          </article>
+        </div>
+        <p class="panel-foot">Bonus berbeda per paket, antara lain 50 porsi buffet keluarga, organ tunggal &amp; penyanyi, serta foto pre-wedding indoor untuk paket Exclusive. <a href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">Buka katalog halaman 10–12</a> untuk rincian lengkap.</p>
+      </div>
+
+      <div class="panel" id="panel-akad" role="tabpanel" aria-labelledby="tab-akad" tabindex="0" hidden>
+        <p class="panel__note">Paket akad intimate dengan MC akad, dekorasi, rias &amp; busana, serta dokumentasi. Pilihan menu catering mengikuti Menu A/B/C.</p>
+        <div class="cards">
+          <article class="card" aria-labelledby="akad-bronze">
+            <p class="card__kicker">Bronze</p>
+            <h3 id="akad-bronze">Akad Intimate</h3>
+            <p class="card__price">Rp 10.500.000</p>
+            <ul>
+              <li>Include MC Akad</li>
+              <li>Dekorasi: backdrop 3×2 m, welcome gate, 4 standing flower, sofa pengantin, kotak angpau, buku tamu</li>
+              <li>Rias akad pengantin, busana akad pengantin, melati pengantin pria</li>
+              <li>Photo &amp; video: video cinematic 1 menit, all file photo, durasi 4 jam</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Akad%20Intimate%20Bronze%20(Rp%2010.500.000).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Akad Bronze</a>
+              <p class="card__fine">Exclude melati adat &amp; melati pengantin wanita. Tanpa catering pada paket ini.</p>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="akad-silver">
+            <p class="card__kicker">Silver</p>
+            <h3 id="akad-silver">Akad Intimate</h3>
+            <p class="card__price">Rp 18.000.000</p>
+            <ul>
+              <li>Include MC Akad · <strong>Catering 100 pax</strong></li>
+              <li>Dekorasi: backdrop 3×2 m, welcome gate, 4 standing flower, sofa pengantin, kotak angpau, buku tamu</li>
+              <li>Rias &amp; busana akad pengantin, melati pengantin pria</li>
+              <li>Photo &amp; video: cinematic 1 menit, all file photo, durasi 4 jam</li>
+              <li>Bonus: sewa ring box, seserahan 6 unit, hand bouquet, dekorasi photobooth</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Akad%20Intimate%20Silver%20(Rp%2018.000.000).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Akad Silver</a>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="akad-platinum">
+            <p class="card__kicker">Platinum</p>
+            <h3 id="akad-platinum">Akad Intimate</h3>
+            <p class="card__price">Rp 23.000.000</p>
+            <ul>
+              <li>Include MC Akad · <strong>Catering 200 pax</strong></li>
+              <li>Dekorasi: backdrop 3×2 m, welcome gate, 4 standing flower, sofa pengantin, kotak angpau, buku tamu</li>
+              <li>Rias &amp; busana akad pengantin, melati pengantin pria</li>
+              <li>Photo &amp; video: cinematic 1 menit, all file photo, durasi 4 jam</li>
+              <li>Bonus: sewa ring box, seserahan 6 unit, hand bouquet, dekorasi photobooth, souvenir 100 pcs</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Akad%20Intimate%20Platinum%20(Rp%2023.000.000).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Akad Platinum</a>
+            </div>
+          </article>
+        </div>
+        <p class="panel-foot">Catering 200/100 pax mencakup nasi putih, nasi goreng, sop, menu ayam/ikan, menu daging, kerupuk, pudding, buah, snack, dan air mineral. <a href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">Lihat katalog halaman 5–8</a>.</p>
+      </div>
+
+      <div class="panel" id="panel-engagement" role="tabpanel" aria-labelledby="tab-engagement" tabindex="0" hidden>
+        <p class="panel__note">Paket lamaran dengan rias, dekorasi, dan dokumentasi. Harga make up belum termasuk transportasi.</p>
+        <div class="cards">
+          <article class="card" aria-labelledby="eng-basic">
+            <p class="card__kicker">Make Up &amp; Decoration</p>
+            <h3 id="eng-basic">Engagement</h3>
+            <p class="card__price">Rp 1.500.000</p>
+            <ul>
+              <li>Make up (tidak termasuk transportasi)</li>
+              <li>Backdrop grass hias bunga artificial 2×2 m</li>
+              <li>Initial huruf &amp; welcome board</li>
+              <li>Karpet hijau &amp; hand bouquet fresh flower</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Engagement%20Make%20Up%20%26%20Decoration%20(Rp%201.500.000).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya paket ini</a>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="eng-bronze">
+            <p class="card__kicker">Bronze</p>
+            <h3 id="eng-bronze">Engagement</h3>
+            <p class="card__price">Rp 2.800.000</p>
+            <ul>
+              <li>Make up (tidak termasuk transportasi)</li>
+              <li>Dekorasi: backdrop kain 2×2 m, karpet hijau, welcome sign, standard lighting, 2 standing flower</li>
+              <li>Photo &amp; video: video cinematic 1 menit, all file photo (flashdisk)</li>
+              <li>Durasi acara 3 jam</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Engagement%20Bronze%20(Rp%202.800.000).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Engagement Bronze</a>
+            </div>
+          </article>
+          <article class="card" aria-labelledby="eng-silver">
+            <p class="card__kicker">Silver</p>
+            <h3 id="eng-silver">Engagement</h3>
+            <p class="card__price">Rp 3.200.000</p>
+            <ul>
+              <li>Make up (tidak termasuk transportasi)</li>
+              <li>Dekorasi: backdrop (grass/circle/white) 2×2 m, karpet hijau, welcome sign, full lighting, 2 standing flower</li>
+              <li>Name initial, ring box, hand bouquet</li>
+              <li>Photo &amp; video: video cinematic 1 menit, all file photo (flashdisk), durasi 3 jam</li>
+            </ul>
+            <div class="card__foot">
+              <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20mau%20tanya%20Paket%20Engagement%20Silver%20(Rp%203.200.000).%20Tanggal%20acara%3A%20..." target="_blank" rel="noopener">Tanya Engagement Silver</a>
+            </div>
+          </article>
+        </div>
+        <p class="panel-foot">Rincian lengkap paket engagement ada di <a href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">katalog halaman 4</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="galeri" aria-labelledby="galeri-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">02 — Galeri katalog</p>
+        <h2 id="galeri-title">Suasana yang diurus Kenzie.</h2>
+        <p>Foto-foto ini berasal dari katalog resmi Kenzie Catering yang ditautkan di halaman <a href="https://msha.ke/kenziecatering" target="_blank" rel="noopener">msha.ke/kenziecatering</a> — mulai dari meja buffet, pelaminan, sampai dessert.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot shot--a">
+          <div class="shot__img"><img src="assets/foto/bouquet.webp" alt="Buket bunga mawar putih dan blush yang dipegang pengantin, foto dari katalog Kenzie Catering." width="1000" height="907" loading="lazy" decoding="async"></div>
+          <figcaption>Buket &amp; cincin pengantin</figcaption>
+        </figure>
+        <figure class="shot shot--b">
+          <div class="shot__img"><img src="assets/foto/buffet-table.webp" alt="Meja buffet berlapis taplak putih dengan piring, chafing dish, dan bunga di vas, foto dari katalog Kenzie Catering." width="744" height="900" loading="lazy" decoding="async"></div>
+          <figcaption>Meja buffet &amp; dekorasi bunga</figcaption>
+        </figure>
+        <figure class="shot shot--c">
+          <div class="shot__img"><img src="assets/foto/decor-arch.webp" alt="Dekorasi latar hijau dengan tirai kain ungu dan rangkaian bunga, foto dari katalog Kenzie Catering." width="744" height="900" loading="lazy" decoding="async"></div>
+          <figcaption>Dekorasi akad &amp; pelaminan</figcaption>
+        </figure>
+        <figure class="shot shot--d">
+          <div class="shot__img"><img src="assets/foto/dessert-box.webp" alt="Kotak dessert berisi aneka kue kecil, foto dari katalog Kenzie Catering." width="616" height="388" loading="lazy" decoding="async"></div>
+          <figcaption>Dessert box</figcaption>
+        </figure>
+        <figure class="shot shot--e">
+          <div class="shot__img"><img src="assets/foto/pelaminan.webp" alt="Pelaminan dengan kursi putih dan dekorasi bunga di atas karpet hijau, foto dari katalog Kenzie Catering." width="384" height="242" loading="lazy" decoding="async"></div>
+          <figcaption>Pelaminan</figcaption>
+        </figure>
+        <figure class="shot shot--f">
+          <div class="shot__img"><img src="assets/foto/akad.webp" alt="Prosesi akad dengan kursi pengantin dan dekorasi bunga, foto dari katalog Kenzie Catering." width="319" height="201" loading="lazy" decoding="async"></div>
+          <figcaption>Prosesi akad</figcaption>
+        </figure>
+      </div>
+      <p class="gallery__foot">Sumber seluruh foto: katalog PDF Kenzie Catering (16 halaman). <a href="assets/katalog-kenzie-catering.pdf" target="_blank" rel="noopener">Unduh katalog PDF</a> atau <a href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">buka versi flipbook</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="cara" aria-labelledby="cara-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">03 — Cara pesan</p>
+        <h2 id="cara-title">Tiga langkah, lalu tim cek ketersediaan.</h2>
+      </div>
+      <div class="steps-wrap">
+        <ol class="steps">
+          <li>
+            <h3>Pilih paket di halaman ini</h3>
+            <p>Catat nama paket atau menu, lalu siapkan tanggal acara, lokasi, dan perkiraan jumlah tamu.</p>
+          </li>
+          <li>
+            <h3>Kirim detail lewat WhatsApp atau email</h3>
+            <p>Tombol di setiap paket sudah menyiapkan pesan pembuka. Kamu tinggal melengkapi tanggal dan lokasi acara.</p>
+            <div class="btn-row">
+              <a class="btn btn--dark" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20ingin%20bertanya%20tentang%20paket%20untuk%20acara%20saya.%20Tanggal%3A%20...%20Lokasi%3A%20...%20Jumlah%20tamu%3A%20..." target="_blank" rel="noopener">Chat WhatsApp 0856-9182-0430</a>
+              <a class="btn btn--outline" href="mailto:kenziecatering22@gmail.com?subject=Inquiry%20Paket%20Kenzie%20Catering">Kirim email</a>
+            </div>
+          </li>
+          <li>
+            <h3>Terima konfirmasi &amp; rincian pembayaran</h3>
+            <p>Setelah ketersediaan dicek, tim mengirim rincian paket dan jadwal pembayaran. DP mengikat harga sesuai ketentuan katalog.</p>
+          </li>
+        </ol>
+        <aside class="notes-card" aria-labelledby="notes-title">
+          <h3 id="notes-title">Catatan dari katalog</h3>
+          <p>Ringkasan ketentuan pada katalog resmi; ketentuan terbaru berlaku sesuai katalog.</p>
+          <ul>
+            <li><strong>DP:</strong> minimal 10% dari total atau Rp 3.000.000, mana yang lebih besar.</li>
+            <li><strong>Pembayaran:</strong> 50% paling lambat 1 bulan sebelum acara, 40% pelunasan paling lambat 2 minggu sebelum acara.</li>
+            <li><strong>Perubahan menu/paket:</strong> dikonfirmasi paling lambat 2 minggu sebelum acara.</li>
+            <li><strong>Foto &amp; video:</strong> diberikan sekitar 3 minggu setelah acara.</li>
+            <li><strong>Overtime:</strong> resepsi lebih dari 3 jam dikenakan charge overtime.</li>
+            <li><strong>Pajak:</strong> harga belum termasuk PB1 dan/atau PPN 10% yang dipungut gedung, jika ada.</li>
+            <li><strong>Pembayaran:</strong> hanya ke rekening BCA atau CIMB Niaga a.n. Dwi Wulandari.</li>
+          </ul>
+          <p><a href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">Baca ketentuan lengkap di katalog (halaman 14)</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontak" aria-labelledby="kontak-title">
+    <div class="wrap">
+      <div class="contact__head">
+        <p class="eyebrow">04 — Kontak</p>
+        <h2 id="kontak-title">Siap tanya paket?</h2>
+        <p>Sebutkan tanggal acara, lokasi, dan jumlah tamu supaya tim Kenzie bisa langsung mengecek ketersediaan dan rincian paket yang paling pas.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact-card">
+          <h3>WhatsApp</h3>
+          <a class="big" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20ingin%20bertanya%20tentang%20paket%20untuk%20acara%20saya.%20Tanggal%3A%20...%20Lokasi%3A%20...%20Jumlah%20tamu%3A%20..." target="_blank" rel="noopener">0856-9182-0430</a>
+          <p>Kontak WhatsApp yang tercantum di katalog dan msha.ke/kenziecatering.</p>
+          <a class="btn btn--gold" href="https://wa.me/6285691820430?text=Halo%20Kenzie%20Catering%2C%20saya%20ingin%20bertanya%20tentang%20paket%20untuk%20acara%20saya.%20Tanggal%3A%20...%20Lokasi%3A%20...%20Jumlah%20tamu%3A%20..." target="_blank" rel="noopener">Buka WhatsApp</a>
+        </div>
+        <div class="contact-card">
+          <h3>Email</h3>
+          <a class="big" href="mailto:kenziecatering22@gmail.com?subject=Inquiry%20Paket%20Kenzie%20Catering">kenziecatering22@gmail.com</a>
+          <p>Untuk kirim brief acara, lampiran referensi, atau pertanyaan yang lebih panjang.</p>
+          <a class="btn btn--outline" href="mailto:kenziecatering22@gmail.com?subject=Inquiry%20Paket%20Kenzie%20Catering">Tulis email</a>
+        </div>
+        <div class="contact-card">
+          <h3>Kantor</h3>
+          <p><strong style="color:#FBF4E7;font-weight:600;">Cipondoh Makmur</strong><br>Jl. Gelora Raya Blok F6 No. 3, Cipondoh, Tangerang, Banten 15148</p>
+          <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Gelora%20Raya%20Blok%20F6%20No.3%2C%20Cipondoh%2C%20Tangerang" target="_blank" rel="noopener">Buka di Google Maps</a>
+        </div>
+        <div class="contact-card contact-card--wide">
+          <h3>Katalog &amp; link bio</h3>
+          <div class="link-list">
+            <a class="inline" href="https://heyzine.com/flip-book/e3a432eb8b.html" target="_blank" rel="noopener">Katalog flipbook (heyzine.com)</a>
+            <a class="inline" href="assets/katalog-kenzie-catering.pdf" target="_blank" rel="noopener">Katalog PDF — 16 halaman</a>
+            <a class="inline" href="https://msha.ke/kenziecatering" target="_blank" rel="noopener">Link bio resmi — msha.ke/kenziecatering</a>
+          </div>
+        </div>
+        <div class="contact-card contact-card--wide">
+          <h3>Instagram &amp; Facebook</h3>
+          <div class="link-list">
+            <a class="inline" href="https://instagram.com/kenzie_catering" target="_blank" rel="noopener">@kenzie_catering — Kenzie Catering</a>
+            <a class="inline" href="https://instagram.com/kenzie_wedding" target="_blank" rel="noopener">@kenzie_wedding — Make up &amp; busana</a>
+            <a class="inline" href="https://instagram.com/kenziedecoration" target="_blank" rel="noopener">@kenziedecoration — Dekorasi</a>
+            <a class="inline" href="https://instagram.com/kenziesouvenir" target="_blank" rel="noopener">@kenziesouvenir — Souvenir &amp; undangan</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact__foot">
+        <span>Sumber data: katalog resmi Kenzie Catering, msha.ke/kenziecatering, dan profil @kenzie_catering.</span>
+        <span>Harga &amp; ketersediaan mengikuti konfirmasi terbaru dari Kenzie Catering.</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <p><strong>Concept demo, not the official website of Kenzie Catering.</strong> Halaman ini adalah contoh desain dan bukan situs resmi, afiliasi, atau perwakilan Kenzie Catering. Nama, paket, harga, dan foto berasal dari katalog serta tautan publik Kenzie Catering.</p>
+    <p>Demo konsep · Januari 2027</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('nav-toggle');
+  var mobileNav=document.getElementById('mobile-nav');
+  function closeNav(){
+    if(!mobileNav.hidden){mobileNav.hidden=true;toggle.setAttribute('aria-expanded','false');}
+  }
+  toggle.addEventListener('click',function(){
+    var open=toggle.getAttribute('aria-expanded')==='true';
+    toggle.setAttribute('aria-expanded',String(!open));
+    mobileNav.hidden=open;
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeNav);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeNav();}});
+
+  var tabs=Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function selectTab(tab,focus){
+    tabs.forEach(function(t){
+      var on=t===tab;
+      t.setAttribute('aria-selected',String(on));
+      t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    });
+    if(focus){tab.focus();}
+  }
+  tabs.forEach(function(tab,i){
+    tab.addEventListener('click',function(){selectTab(tab,false);});
+    tab.addEventListener('keydown',function(e){
+      var next=null;
+      if(e.key==='ArrowRight'){next=(i+1)%tabs.length;}
+      else if(e.key==='ArrowLeft'){next=(i-1+tabs.length)%tabs.length;}
+      else if(e.key==='Home'){next=0;}
+      else if(e.key==='End'){next=tabs.length-1;}
+      if(next===null){return;}
+      e.preventDefault();selectTab(tabs[next],true);
+    });
+  });
+})();
+</script>
+</body>
+</html>
